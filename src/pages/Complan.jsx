@@ -1,6 +1,5 @@
-import React from "react";
 import PackagesSection from "../components/PackagesSection";
-import CompensationSection from "../components/CommpensationSection";
+import CompensationSection from "../components/CompensationSection";
 
 function Complan() {
   return (

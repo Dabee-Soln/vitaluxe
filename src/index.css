@@ -1,24 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand Colors from Logo - Light Mode Luxe Theme */
-  --color-vitaluxe-bg: #f8fafc;
-  --color-vitaluxe-surface: #ffffff;
+  /* Brand Colors extracted from Nexxuz Multinational PDF */
+  --color-nexxuz-bg: #f8fafc;
+  --color-nexxuz-surface: #ffffff;
   
-  --color-vitaluxe-navy-950: #070d14;
-  --color-vitaluxe-navy-900: #0b131e;
-  --color-vitaluxe-navy-700: #1e3047;
+  --color-nexxuz-navy-950: #08121e;
+  --color-nexxuz-navy-900: #0f1d2e;
 
-  --color-vitaluxe-green-900: #0a3d24;
-  --color-vitaluxe-green-800: #0f5132;
-  --color-vitaluxe-green-600: #259e56;
-  --color-vitaluxe-green-500: #2d9c52;
-  --color-vitaluxe-green-100: #e8f5e9;
+  --color-nexxuz-green-950: #052e1b;
+  --color-nexxuz-green-900: #084227;
+  --color-nexxuz-green-800: #0f5c38;
+  --color-nexxuz-green-600: #16a34a;
+  --color-nexxuz-green-500: #22c55e;
+  --color-nexxuz-green-100: #e8f5ee;
 
-  --color-vitaluxe-gold-600: #b88308;
-  --color-vitaluxe-gold-500: #e5a910;
-  --color-vitaluxe-gold-400: #f1bf28;
-  --color-vitaluxe-gold-100: #fef8e7;
+  --color-nexxuz-gold-600: #a67c2e;
+  --color-nexxuz-gold-500: #c59b43;
+  --color-nexxuz-gold-400: #e5a910;
+  --color-nexxuz-gold-300: #f3c64f;
+  --color-nexxuz-gold-100: #fbf6eb;
 
   /* Fonts Configuration */
   --font-header: "Montserrat", sans-serif;
@@ -28,7 +29,7 @@
 @layer base {
   body {
     font-family: var(--font-body);
-    background-color: var(--color-vitaluxe-bg);
+    background-color: var(--color-nexxuz-bg);
     color: #1e293b;
   }
 
