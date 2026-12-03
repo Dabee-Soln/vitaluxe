@@ -1,6 +1,10 @@
 import { Link } from "react-router";
+import { FaMapMarkerAlt, FaFacebookF, FaInstagram } from "react-icons/fa";
 
 export default function Footer() {
+  const officeAddress = "5, Clement Isong Street, By APICO House, off Abak Road, Uyo, Akwa Ibom State. State, Nigeria";
+  const googleMapsUrl = "https://maps.app.goo.gl/dB5mh2uqXKu68yZh9";
+
   return (
     <footer className="bg-nexxuz-navy-950 text-slate-400 pt-16 pb-8 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -30,6 +34,28 @@ export default function Footer() {
               through organic wellness formulations and sustainable empowerment
               models.
             </p>
+
+            {/* Social Links */}
+            <div className="flex items-center gap-3 pt-1">
+              <a
+                href="https://web.facebook.com/Nexxuzmultinational"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Nexxuz Multinational on Facebook"
+                className="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:bg-nexxuz-green-900 hover:text-nexxuz-gold-400 hover:border-nexxuz-gold-500/40 transition-all"
+              >
+                <FaFacebookF className="text-sm" />
+              </a>
+              <a
+                href="https://www.instagram.com/nexxuzmultinational/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Nexxuz Multinational on Instagram"
+                className="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:bg-nexxuz-green-900 hover:text-nexxuz-gold-400 hover:border-nexxuz-gold-500/40 transition-all"
+              >
+                <FaInstagram className="text-base" />
+              </a>
+            </div>
           </div>
 
           <div>
@@ -70,12 +96,14 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
-                  to="https://nexxmulti.com/default.aspx"
+                <a
+                  href="https://nexxmulti.com/default.aspx"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-nexxuz-gold-400 transition-colors"
                 >
                   Distributor Login
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
@@ -124,10 +152,15 @@ export default function Footer() {
             <h4 className="font-header font-bold text-white mb-4">
               Contact Us
             </h4>
-            <p className="text-sm leading-relaxed">
-              Have questions regarding products, stockist partnerships, or
-              compensation tiers? Connect with our support desk.
-            </p>
+            <a
+              href={googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-start gap-3 text-sm leading-relaxed text-slate-400 hover:text-nexxuz-gold-400 transition-colors"
+            >
+              <FaMapMarkerAlt className="text-nexxuz-gold-400 text-base mt-1 shrink-0 group-hover:scale-110 transition-transform" />
+              <span>{officeAddress}</span>
+            </a>
           </div>
         </div>
 
