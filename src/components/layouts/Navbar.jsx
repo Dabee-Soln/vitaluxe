@@ -61,13 +61,13 @@ export default function Navbar() {
 
           {/* RHS: Dedicated Login CTA Button */}
           <div className="hidden md:flex items-center shrink-0">
-            <Link
-              to={loginLink.href}
+            <a
+              href={loginLink.href}
               className="flex items-center gap-2 bg-nexxuz-green-900 hover:bg-nexxuz-green-950 text-white font-header text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-all hover:shadow-md"
             >
               <FaUserLock className="text-nexxuz-gold-400" />
               {loginLink.name}
-            </Link>
+            </a>
           </div>
 
           {/* Mobile Menu Toggle Button */}
