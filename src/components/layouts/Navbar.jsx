@@ -95,14 +95,14 @@ export default function Navbar() {
             </Link>
           ))}
 
-          <Link
-            to={loginLink.href}
+          <a
+            href={loginLink.href}
             onClick={() => setIsOpen(false)}
             className="flex items-center justify-center gap-2 bg-nexxuz-green-900 text-white font-header text-sm font-semibold px-5 py-2.5 rounded-lg shadow-xs mt-3"
           >
             <FaUserLock className="text-nexxuz-gold-400" />
             {loginLink.name}
-          </Link>
+          </a>
         </div>
       )}
     </nav>
